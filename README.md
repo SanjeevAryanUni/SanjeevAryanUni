@@ -1,14 +1,12 @@
 <img src="./art/harbour.svg" width="100%" alt="Sanjeev Aryan · Full-stack developer and AI student at SRMIST. Mini Sanjeev and Pen float beside the computer in Dad’s office.">
 
-I went to my dad’s office to play games. I stayed to figure out how the computer worked. My first program taught a turtle to draw a house. Years later, I gave **Pen** a whole harbour to explore.
+I went to my dad’s office to play games. I stayed to figure out how the computer worked. My first program made a turtle named **Pen** draw a house. Years later, I gave him a whole harbour to explore.
 
 <p align="center">
-  <a href="https://github.com/SanjeevAryanUni/Vigilance"><img width="49%" src="./art/vigilance.webp" alt="Vigilance · Mapping road damage from bus cameras"></a>
-  <a href="https://github.com/parthjaina2107/FlowPilot"><img width="49%" src="./art/flowpilot.webp" alt="FlowPilot · Teaching an Android phone a voice shortcut"></a>
+  <a href="https://github.com/SanjeevAryanUni/Vigilance"><picture><source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/SanjeevAryanUni/SanjeevAryanUni/main/art/vigilance-small.webp"><img width="50%" src="./art/vigilance.webp" alt="Vigilance · Mapping road damage from bus cameras"></picture></a><a href="https://github.com/parthjaina2107/FlowPilot"><picture><source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/SanjeevAryanUni/SanjeevAryanUni/main/art/flowpilot-small.webp"><img width="50%" src="./art/flowpilot.webp" alt="FlowPilot · Teaching an Android phone a voice shortcut"></picture></a>
 </p>
 <p align="center">
-  <a href="https://github.com/SanjeevAryanUni/DropLink"><img width="49%" src="./art/droplink.webp" alt="DropLink · Moving files between Fedora and Android"></a>
-  <a href="https://github.com/SanjeevAryanUni/klickr"><img width="49%" src="./art/klickr.webp" alt="Klickr · Keyboard sounds for macOS, Windows and Linux"></a>
+  <a href="https://github.com/SanjeevAryanUni/DropLink"><picture><source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/SanjeevAryanUni/SanjeevAryanUni/main/art/droplink-small.webp"><img width="50%" src="./art/droplink.webp" alt="DropLink · Moving files between Fedora and Android"></picture></a><a href="https://github.com/SanjeevAryanUni/klickr"><picture><source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/SanjeevAryanUni/SanjeevAryanUni/main/art/klickr-small.webp"><img width="50%" src="./art/klickr.webp" alt="Klickr · Keyboard sounds for macOS, Windows and Linux"></picture></a>
 </p>
 
 ### How they work
