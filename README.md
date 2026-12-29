@@ -1,21 +1,21 @@
-![Sanjeev Aryan · Desktop software and real-time systems](./keyboard.svg)
+![Sanjeev Aryan · Software developer](./horizon.svg)
 
-I build desktop apps in Rust and Swift. One question behind **Klickr** was whether a laptop could tell how hard you tap a key. On supported MacBooks, it can estimate that from vibrations.
+I like building software that connects devices to the world around them. Here are three questions I’ve explored in code.
 
-### [Klickr](https://github.com/SanjeevAryanUni/klickr)  ·  Keyboard audio
+### [Vigilance](https://github.com/SanjeevAryanUni/Vigilance) · Computer vision
 
-Klickr gives your keyboard 14 different sounds on macOS, Windows and Linux. Compare the same six keystrokes on a 1960s typewriter, Cherry MX Blue and Holy Panda switches.
+**Could a bus spot potholes on its usual route?** I led our Smart India Hackathon team and designed the architecture for a prototype that maps road damage and groups repeat sightings.
 
-[**Listen for 6 seconds ↗**](https://raw.githubusercontent.com/SanjeevAryanUni/klickr/main/docs/media/compare.mp3) · [Download the offline sampler](https://github.com/SanjeevAryanUni/klickr/releases/latest/download/Klickr-preview.html)
+[Watch the walkthrough](https://github.com/SanjeevAryanUni/Vigilance/raw/main/images/vigilance_demo.mp4) · [Explore the project](https://github.com/SanjeevAryanUni/Vigilance)
 
-### [DropLink](https://github.com/SanjeevAryanUni/DropLink)  ·  Local file transfer
+### [DropLink](https://github.com/SanjeevAryanUni/DropLink) · Networking
 
-Pair a Fedora desktop and an Android phone to share files and clipboard text over Wi-Fi. If the connection drops, the transfer can pick up where it left off.
+**What happens if Wi-Fi drops halfway through a transfer?** DropLink resumes the transfer when you reconnect. It also lets you share clipboard text between Fedora and Android over the local network.
 
 [Desktop code](https://github.com/SanjeevAryanUni/DropLink/tree/main/desktop) · [Android code](https://github.com/SanjeevAryanUni/DropLink/tree/main/android)
 
-### [Vigilance](https://github.com/SanjeevAryanUni/Vigilance)  ·  Road inspection
+### [Klickr](https://github.com/SanjeevAryanUni/klickr) · Desktop audio
 
-I led our Smart India Hackathon team and designed the full-stack architecture. Our prototype maps road damage from bus cameras and groups repeated sightings of the same pothole.
+**Can a laptop tell how hard you tap a key?** On supported MacBooks, Klickr uses vibrations to estimate impact. Its keyboard sounds also respond to typing rhythm on Windows and Linux.
 
-[Watch the 20-second walkthrough ↗](https://github.com/SanjeevAryanUni/Vigilance/raw/main/images/vigilance_demo.mp4)
+[Hear the comparison](https://raw.githubusercontent.com/SanjeevAryanUni/klickr/main/docs/media/compare.mp3) · [Try the sampler](https://github.com/SanjeevAryanUni/klickr/releases/latest/download/Klickr-preview.html)
