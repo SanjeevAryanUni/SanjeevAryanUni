@@ -1,21 +1,22 @@
-![Sanjeev Aryan · Software developer](./horizon.svg)
+<img src="./art/harbour.svg" width="100%" alt="Sanjeev Aryan · Full-stack developer and AI student at SRMIST. Mini Sanjeev and Pen float beside the computer in Dad’s office.">
 
-I like building software that connects devices to the world around them. Here are three questions I’ve explored in code.
+I went to my dad’s office to play games. I stayed to figure out how the computer worked. My first program taught a turtle to draw a house. Years later, I gave **Pen** a whole harbour to explore.
 
-### [Vigilance](https://github.com/SanjeevAryanUni/Vigilance) · Computer vision
+<p align="center">
+  <a href="https://github.com/SanjeevAryanUni/Vigilance"><img width="49%" src="./art/vigilance.webp" alt="Vigilance · Mapping road damage from bus cameras"></a>
+  <a href="https://github.com/parthjaina2107/FlowPilot"><img width="49%" src="./art/flowpilot.webp" alt="FlowPilot · Teaching an Android phone a voice shortcut"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/SanjeevAryanUni/DropLink"><img width="49%" src="./art/droplink.webp" alt="DropLink · Moving files between Fedora and Android"></a>
+  <a href="https://github.com/SanjeevAryanUni/klickr"><img width="49%" src="./art/klickr.webp" alt="Klickr · Keyboard sounds for macOS, Windows and Linux"></a>
+</p>
 
-**Could a bus spot potholes on its usual route?** I led our Smart India Hackathon team and designed the architecture for a prototype that maps road damage and groups repeat sightings.
+### How they work
 
-[Watch the walkthrough](https://github.com/SanjeevAryanUni/Vigilance/raw/main/images/vigilance_demo.mp4) · [Explore the project](https://github.com/SanjeevAryanUni/Vigilance)
+**[Vigilance](https://github.com/SanjeevAryanUni/Vigilance)** · I led our team in building a road inspection prototype. In our demo, we grouped 39 recorded passes into 9 clusters so repeated sightings wouldn’t crowd the map. [Watch the 20-second walkthrough ↗](https://github.com/SanjeevAryanUni/Vigilance/raw/main/images/vigilance_demo.mp4)
 
-### [DropLink](https://github.com/SanjeevAryanUni/DropLink) · Networking
+**[FlowPilot](https://github.com/parthjaina2107/FlowPilot)** · I led systems and AI for Team Cheesecake. Our Android prototype learns a task from a demonstration, then replays it when you ask by voice.
 
-**What happens if Wi-Fi drops halfway through a transfer?** DropLink resumes the transfer when you reconnect. It also lets you share clipboard text between Fedora and Android over the local network.
+**[DropLink](https://github.com/SanjeevAryanUni/DropLink)** · I built a local connection between [Fedora](https://github.com/SanjeevAryanUni/DropLink/tree/main/desktop) and [Android](https://github.com/SanjeevAryanUni/DropLink/tree/main/android) for clipboard text and files. If Wi-Fi drops, the transfer resumes from where it stopped.
 
-[Desktop code](https://github.com/SanjeevAryanUni/DropLink/tree/main/desktop) · [Android code](https://github.com/SanjeevAryanUni/DropLink/tree/main/android)
-
-### [Klickr](https://github.com/SanjeevAryanUni/klickr) · Desktop audio
-
-**Can a laptop tell how hard you tap a key?** On supported MacBooks, Klickr uses vibrations to estimate impact. Its keyboard sounds also respond to typing rhythm on Windows and Linux.
-
-[Hear the comparison](https://raw.githubusercontent.com/SanjeevAryanUni/klickr/main/docs/media/compare.mp3) · [Try the sampler](https://github.com/SanjeevAryanUni/klickr/releases/latest/download/Klickr-preview.html)
+**[Klickr](https://github.com/SanjeevAryanUni/klickr)** · I wanted my laptop to sound like a typewriter. Klickr now plays 14 sound packs on macOS, Windows and Linux. [Hear six keystrokes ↗](https://raw.githubusercontent.com/SanjeevAryanUni/klickr/main/docs/media/compare.mp3) · [Try the sampler](https://github.com/SanjeevAryanUni/klickr/releases/latest/download/Klickr-preview.html)
